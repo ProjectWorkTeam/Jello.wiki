@@ -13,7 +13,7 @@ How the page looks after you've made a board
 Default board : with 3 lists : To-Do, In Progress, Complete (subject to change) 
 ![image](https://github.com/Alex-Kim-SD/Jello/assets/114697414/d01b38fe-2559-4ccf-9a51-de22538c9075)
 
-When you hit "Add Card", the card drops down with an option to fill in the card, while the options below change to add or deny making the card 
+When you hit "Add Card", the card drops down with an option to fill in the card, while the options below change to add or deny 
 ![image](https://github.com/Alex-Kim-SD/Jello/assets/114697414/921d341d-f638-4a30-b434-2a12034d6d48)
 
 When "Add Card" is hit, user then sees their card title within their list 
